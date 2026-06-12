@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://c4b8e12j86f1u"]
+
+[ext_resource type="Script" uid="uid://cnvijol5a4kyw" path="res://Scenes/rock_spawner.gd" id="1_ourws"]
+
+[node name="RockSpawner" type="Node3D" unique_id=321858824]
+script = ExtResource("1_ourws")

@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://jvvv5pnywtgo"]
+
+[ext_resource type="PackedScene" uid="uid://dnecmfrxynot4" path="res://Assets/River/grass_tufts_01.glb" id="1_f2wbb"]
+[ext_resource type="Shader" uid="uid://bifltg3r6fjhh" path="res://Shaders/ground_shader.gdshader" id="2_ebjft"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_y0in2"]
+render_priority = 0
+shader = ExtResource("2_ebjft")
+shader_parameter/ground_color = Color(0.3882353, 0.78039217, 0.3019608, 1)
+shader_parameter/outline_mask = 1.0
+
+[node name="grass_tufts_012" unique_id=419713657 instance=ExtResource("1_f2wbb")]
+
+[node name="grass_tufts_01" parent="." index="0" unique_id=1422769746]
+surface_material_override/0 = SubResource("ShaderMaterial_y0in2")

@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://ctvvquu4cr52g"]
+
+[ext_resource type="Script" uid="uid://b65nybbpyjwu8" path="res://Scenes/bottle.gd" id="1_5jbl6"]
+[ext_resource type="PackedScene" uid="uid://cncsl30ycjs1u" path="res://Assets/Ship In a Bottle/Ship In a Bottle_model_v02.blend" id="2_d78q1"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_d78q1"]
+
+[node name="Bottle" type="RigidBody3D" unique_id=2034998473]
+mass = 0.5
+center_of_mass_mode = 1
+linear_damp = 2.0
+angular_damp = 2.0
+script = ExtResource("1_5jbl6")
+
+[node name="Ship In a Bottle_model_v02" parent="." unique_id=1415404085 instance=ExtResource("2_d78q1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.852648e-05, -0.026327804, 1.7374754e-05)
+
+[node name="RayCastUp" type="RayCast3D" parent="." unique_id=1012379308]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.039550446, 0)
+target_position = Vector3(0, 100, 0)
+collision_mask = 2
+
+[node name="RayCastDown" type="RayCast3D" parent="." unique_id=194470423]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035720915, 0)
+target_position = Vector3(0, -100, 0)
+collision_mask = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=732505535]
+transform = Transform3D(0.14, 0, 0, 0, -6.119594e-09, -0.14, 0, 0.14, -6.119594e-09, 0, 0.054402195, 0.0035479665)
+shape = SubResource("CapsuleShape3D_d78q1")

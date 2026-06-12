@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://bf4mxeivkbjbm"]
+
+[ext_resource type="Shader" uid="uid://de4s8l7jecutp" path="res://Shaders/grass_billboard.gdshader" id="1_543xm"]
+[ext_resource type="ArrayMesh" uid="uid://c5r280o12kj3c" path="res://Assets/Foliage/Grass Base .obj" id="1_k1ews"]
+[ext_resource type="Texture2D" uid="uid://cwclin64wgror" path="res://Assets/Foliage/Grass01.png" id="1_w34vg"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_k1ews"]
+render_priority = 0
+shader = ExtResource("1_543xm")
+shader_parameter/grass_color = Color(0.3882353, 0.78039217, 0.3019608, 1)
+shader_parameter/grass_alpha = ExtResource("1_w34vg")
+shader_parameter/grass_bend_amount = 1.0
+shader_parameter/sway_back = 1.0
+shader_parameter/light_steps = 3.0
+
+[node name="Node3D" type="Node3D" unique_id=310167249]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=208933772]
+cast_shadow = 0
+mesh = ExtResource("1_k1ews")
+surface_material_override/0 = SubResource("ShaderMaterial_k1ews")

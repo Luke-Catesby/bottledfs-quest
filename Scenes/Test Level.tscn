@@ -1,0 +1,99 @@
+[gd_scene format=3 uid="uid://bvk4ox8boa86g"]
+
+[ext_resource type="PackedScene" uid="uid://ctvvquu4cr52g" path="res://Scenes/Bottle.tscn" id="1_omj1r"]
+[ext_resource type="Shader" uid="uid://c6qhkhar3xobg" path="res://Shaders/edge_detection.gdshader" id="3_1pj3s"]
+[ext_resource type="Script" uid="uid://bh52uo1cypbbr" path="res://Scenes/camera_3d.gd" id="3_yfk4l"]
+[ext_resource type="PackedScene" uid="uid://bb3grqathusxs" path="res://Scenes/river_segment_01.tscn" id="6_qfxak"]
+[ext_resource type="PackedScene" uid="uid://cwhe8qrkdkwmj" path="res://Scenes/tree.tscn" id="7_t26mr"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_omj1r"]
+size = Vector3(200, 0.01, 200)
+
+[sub_resource type="QuadMesh" id="QuadMesh_yfk4l"]
+flip_faces = true
+size = Vector2(2, 2)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_1pj3s"]
+render_priority = -1
+shader = ExtResource("3_1pj3s")
+shader_parameter/lightIntensity = 1.25
+shader_parameter/lineAlpha = 0.7
+shader_parameter/useLighting = true
+shader_parameter/lineHighlight = 0.1
+shader_parameter/lineShadow = 0.5
+
+[sub_resource type="PhysicalSkyMaterial" id="PhysicalSkyMaterial_mbfsj"]
+ground_color = Color(0.176178, 0.131568, 0.0777401, 1)
+
+[sub_resource type="Sky" id="Sky_qfxak"]
+sky_material = SubResource("PhysicalSkyMaterial_mbfsj")
+
+[sub_resource type="Environment" id="Environment_qfxak"]
+background_mode = 2
+background_energy_multiplier = 2.0
+sky = SubResource("Sky_qfxak")
+ssil_intensity = 4.0
+sdfgi_read_sky_light = false
+
+[node name="Test Level" type="Node3D" unique_id=847861650]
+
+[node name="SubViewportContainer" type="SubViewportContainer" parent="." unique_id=749844907]
+texture_filter = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+stretch = true
+stretch_shrink = 3
+
+[node name="SubViewport" type="SubViewport" parent="SubViewportContainer" unique_id=1064707691]
+handle_input_locally = false
+size = Vector2i(640, 360)
+render_target_update_mode = 4
+
+[node name="Water" type="StaticBody3D" parent="SubViewportContainer/SubViewport" unique_id=820700736]
+collision_layer = 2
+collision_mask = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SubViewportContainer/SubViewport/Water" unique_id=282264014]
+shape = SubResource("BoxShape3D_omj1r")
+
+[node name="Camera3D" type="Camera3D" parent="SubViewportContainer/SubViewport" unique_id=574086968]
+current = true
+fov = 10.0
+size = 3.0
+script = ExtResource("3_yfk4l")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="SubViewportContainer/SubViewport/Camera3D" unique_id=1723184496]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.20340705)
+extra_cull_margin = 16384.0
+mesh = SubResource("QuadMesh_yfk4l")
+surface_material_override/0 = SubResource("ShaderMaterial_1pj3s")
+
+[node name="Bottle" parent="SubViewportContainer/SubViewport" unique_id=2034998473 instance=ExtResource("1_omj1r")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.41718376, 0, -0.032268524)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="SubViewportContainer/SubViewport" unique_id=1535979449]
+transform = Transform3D(-0.4399445, 0.7365608, 0.5137335, 0.11346168, -0.5218977, 0.8454285, 0.89083254, 0.43022877, 0.14603265, 0, 4.76559, 0)
+shadow_enabled = true
+shadow_bias = 0.04
+directional_shadow_max_distance = 50.0
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="SubViewportContainer/SubViewport" unique_id=1990135263]
+environment = SubResource("Environment_qfxak")
+
+[node name="Label" type="Label" parent="." unique_id=562382455]
+offset_left = 43.0
+offset_top = 25.0
+offset_right = 144.0
+offset_bottom = 94.0
+theme_override_font_sizes/font_size = 50
+text = "Test"
+metadata/_edit_use_anchors_ = true
+
+[node name="River Segment 01" parent="." unique_id=2033102047 instance=ExtResource("6_qfxak")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0055832863, -4.7683716e-07, -0.010657191)
+
+[node name="Tree" parent="." unique_id=1644265765 instance=ExtResource("7_t26mr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.83842695, 0.19516917, 1.7803588)

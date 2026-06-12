@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://cneql2uagcbl3"]
+
+[ext_resource type="PackedScene" uid="uid://bt55hmcv8dr0i" path="res://Assets/River/grass_plane_01-col.glb" id="1_45mwk"]
+[ext_resource type="Shader" uid="uid://bifltg3r6fjhh" path="res://Shaders/ground_shader.gdshader" id="2_12tow"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_yw0wx"]
+render_priority = 0
+shader = ExtResource("2_12tow")
+shader_parameter/ground_color = Color(0.3882353, 0.78039217, 0.3019608, 1)
+shader_parameter/outline_mask = 1.0
+
+[node name="grass_plane_01-col2" unique_id=723032543 instance=ExtResource("1_45mwk")]
+
+[node name="grass_plane_01" parent="." index="0" unique_id=552695541]
+surface_material_override/0 = SubResource("ShaderMaterial_yw0wx")

@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://qrklprueuxvh"]
+
+[ext_resource type="PackedScene" uid="uid://d366w0yf8lepj" path="res://Assets/Rocks/Rock_01-col.glb" id="1_e3m2f"]
+[ext_resource type="PackedScene" uid="uid://dcc2en68c23yx" path="res://Assets/Rocks/Rock_02-col.glb" id="2_7gdis"]
+[ext_resource type="PackedScene" uid="uid://egjdb0aqtc07" path="res://Assets/Rocks/Rock_03-col.glb" id="3_d4imt"]
+[ext_resource type="PackedScene" uid="uid://b4771xrlsm3bo" path="res://Assets/Rocks/Rock_04-col.glb" id="4_wvluv"]
+[ext_resource type="PackedScene" uid="uid://co2jkyt8l1j5e" path="res://Assets/Rocks/Rock_05-col.glb" id="5_81nxx"]
+[ext_resource type="PackedScene" uid="uid://brej710528lh2" path="res://Assets/Rocks/Rock_06-col.glb" id="6_vri73"]
+[ext_resource type="PackedScene" uid="uid://02ws1qqth007" path="res://Assets/Rocks/Rock_07-col.glb" id="7_2ticy"]
+[ext_resource type="PackedScene" uid="uid://iekn4fa2gymu" path="res://Assets/Rocks/Rock_08-col.glb" id="8_t4747"]
+[ext_resource type="PackedScene" uid="uid://dtcsicuru0rg4" path="res://Assets/Rocks/Rock_09-col.glb" id="9_215qr"]
+[ext_resource type="PackedScene" uid="uid://deer3t8g3x76n" path="res://Assets/Rocks/Rock_10-col.glb" id="10_fe6tv"]
+[ext_resource type="PackedScene" uid="uid://cma7xoqw44rs2" path="res://Assets/Rocks/Rock_11-col.glb" id="11_m2ml4"]
+[ext_resource type="PackedScene" uid="uid://m3okdgusyy1c" path="res://Assets/Rocks/Rock_12-col.glb" id="12_xncpg"]
+[ext_resource type="PackedScene" uid="uid://b5lhovqtxapyb" path="res://Assets/Rocks/Rock_13-col.glb" id="13_jk5kc"]
+[ext_resource type="PackedScene" uid="uid://ccmnvhh4k7768" path="res://Assets/Rocks/Rock_14-col.glb" id="14_gm51o"]
+[ext_resource type="PackedScene" uid="uid://bfcp2dxx5k135" path="res://Assets/Rocks/Rock_15-col.glb" id="15_i2s27"]
+[ext_resource type="PackedScene" uid="uid://da0fqj8beiuch" path="res://Assets/Rocks/Rock_16-col.glb" id="16_8a01q"]
+[ext_resource type="PackedScene" uid="uid://csj4jm7wy43wc" path="res://Assets/Rocks/Rock_17-col.glb" id="17_qc8vg"]
+[ext_resource type="PackedScene" uid="uid://dyfoytx7aoxq6" path="res://Assets/Rocks/Rock_18-col.glb" id="18_dv8mu"]
+[ext_resource type="PackedScene" uid="uid://cmkdjup1oylqo" path="res://Assets/Rocks/Rock_19-col.glb" id="19_ebtbm"]
+[ext_resource type="PackedScene" uid="uid://dhyrlbk74wd1u" path="res://Assets/Rocks/Rock_20-col.glb" id="20_lf8hc"]
+
+[node name="Rocks" type="Node3D" unique_id=492808612]
+
+[node name="Rock_01-col2" parent="." unique_id=738685918 instance=ExtResource("1_e3m2f")]
+
+[node name="Rock_02-col2" parent="." unique_id=132770006 instance=ExtResource("2_7gdis")]
+
+[node name="Rock_03-col2" parent="." unique_id=710644046 instance=ExtResource("3_d4imt")]
+
+[node name="Rock_04-col2" parent="." unique_id=1545861282 instance=ExtResource("4_wvluv")]
+
+[node name="Rock_05-col2" parent="." unique_id=1866483440 instance=ExtResource("5_81nxx")]
+
+[node name="Rock_06-col2" parent="." unique_id=1980130999 instance=ExtResource("6_vri73")]
+
+[node name="Rock_07-col2" parent="." unique_id=851586826 instance=ExtResource("7_2ticy")]
+
+[node name="Rock_08-col2" parent="." unique_id=246389442 instance=ExtResource("8_t4747")]
+
+[node name="Rock_09-col2" parent="." unique_id=1075933442 instance=ExtResource("9_215qr")]
+
+[node name="Rock_10-col2" parent="." unique_id=248922722 instance=ExtResource("10_fe6tv")]
+
+[node name="Rock_11-col2" parent="." unique_id=523870881 instance=ExtResource("11_m2ml4")]
+
+[node name="Rock_12-col2" parent="." unique_id=1060724202 instance=ExtResource("12_xncpg")]
+
+[node name="Rock_13-col2" parent="." unique_id=2045945031 instance=ExtResource("13_jk5kc")]
+
+[node name="Rock_14-col2" parent="." unique_id=175876368 instance=ExtResource("14_gm51o")]
+
+[node name="Rock_15-col2" parent="." unique_id=1929081810 instance=ExtResource("15_i2s27")]
+
+[node name="Rock_16-col2" parent="." unique_id=759455128 instance=ExtResource("16_8a01q")]
+
+[node name="Rock_17-col2" parent="." unique_id=834830321 instance=ExtResource("17_qc8vg")]
+
+[node name="Rock_18-col2" parent="." unique_id=148402049 instance=ExtResource("18_dv8mu")]
+
+[node name="Rock_19-col2" parent="." unique_id=1639944189 instance=ExtResource("19_ebtbm")]
+
+[node name="Rock_20-col2" parent="." unique_id=539673515 instance=ExtResource("20_lf8hc")]

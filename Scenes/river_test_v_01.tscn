@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://c4gk8jtsqmwnb"]
+
+[ext_resource type="PackedScene" uid="uid://co81yp81iqcs5" path="res://Assets/River/River Test V01.blend" id="1_ch7s3"]
+
+[node name="River Test V01" unique_id=96754523 instance=ExtResource("1_ch7s3")]
+
+[node name="StaticBody3D" parent="grass_left" parent_id_path=PackedInt32Array(1599443542) index="0" unique_id=1083135046 groups=["grass_surface"]]
+
+[node name="grass_right" parent="." index="9" unique_id=997327621 groups=["grass_surface"]]

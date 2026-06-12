@@ -1,0 +1,224 @@
+[gd_scene format=3 uid="uid://bb3grqathusxs"]
+
+[ext_resource type="PackedScene" uid="uid://cneql2uagcbl3" path="res://Scenes/grass_plane_01_col_2.tscn" id="2_vuhgb"]
+[ext_resource type="PackedScene" uid="uid://jvvv5pnywtgo" path="res://Scenes/grass_tufts_012.tscn" id="3_5k86n"]
+[ext_resource type="PackedScene" uid="uid://lrlige7emnyr" path="res://Assets/River/water_01.glb" id="3_s364k"]
+[ext_resource type="PackedScene" uid="uid://c4b8e12j86f1u" path="res://Scenes/rock_spawner.tscn" id="4_5k86n"]
+[ext_resource type="Script" uid="uid://coa28i2tcvuuu" path="res://Scenes/FoliageManager.gd" id="5_s364k"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_5k86n"]
+radius = 0.2
+height = 0.4
+
+[node name="River Segment 01" type="Node3D" unique_id=2033102047]
+
+[node name="water_012" parent="." unique_id=893115762 instance=ExtResource("3_s364k")]
+
+[node name="grass_plane_01-col2" parent="." unique_id=723032543 instance=ExtResource("2_vuhgb")]
+
+[node name="grass_tufts_012" parent="." unique_id=419713657 instance=ExtResource("3_5k86n")]
+
+[node name="RockSpawner" parent="." unique_id=321858824 instance=ExtResource("4_5k86n")]
+
+[node name="rock_spawn_point" type="MeshInstance3D" parent="RockSpawner" unique_id=1942230261]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5385437, -2.3841858e-07, 0.8167923)
+mesh = SubResource("SphereMesh_5k86n")
+skeleton = NodePath("../..")
+
+[node name="rock_spawn_point40" type="MeshInstance3D" parent="RockSpawner" unique_id=1249795498]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8978684, -2.3841858e-07, 0.93448883)
+mesh = SubResource("SphereMesh_5k86n")
+skeleton = NodePath("../..")
+
+[node name="rock_spawn_point4" type="MeshInstance3D" parent="RockSpawner" unique_id=105870677]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.1334624, -2.3841858e-07, 0.895953)
+mesh = SubResource("SphereMesh_5k86n")
+skeleton = NodePath("../..")
+
+[node name="rock_spawn_point5" type="MeshInstance3D" parent="RockSpawner" unique_id=502959912]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.491149, -2.3841858e-07, 0.9011368)
+mesh = SubResource("SphereMesh_5k86n")
+skeleton = NodePath("../..")
+
+[node name="rock_spawn_point6" type="MeshInstance3D" parent="RockSpawner" unique_id=2014183363]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.835876, -2.3841858e-07, 0.90372866)
+mesh = SubResource("SphereMesh_5k86n")
+skeleton = NodePath("../..")
+
+[node name="rock_spawn_point7" type="MeshInstance3D" parent="RockSpawner" unique_id=612961702]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.3749971, -2.3841858e-07, 0.95815915)
+mesh = SubResource("SphereMesh_5k86n")
+skeleton = NodePath("../..")
+
+[node name="rock_spawn_point8" type="MeshInstance3D" parent="RockSpawner" unique_id=47475898]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7326837, -2.3841858e-07, 1.0048139)
+mesh = SubResource("SphereMesh_5k86n")
+skeleton = NodePath("../..")
+
+[node name="rock_spawn_point9" type="MeshInstance3D" parent="RockSpawner" unique_id=1940381532]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.3236437, -2.3841858e-07, 0.92187214)
+mesh = SubResource("SphereMesh_5k86n")
+skeleton = NodePath("../..")
+
+[node name="rock_spawn_point32" type="MeshInstance3D" parent="RockSpawner" unique_id=876588587]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.6804798, 0.1942184, 1.8951637)
+mesh = SubResource("SphereMesh_5k86n")
+skeleton = NodePath("../..")
+
+[node name="rock_spawn_point33" type="MeshInstance3D" parent="RockSpawner" unique_id=1786001199]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.955055, 0.1942184, 2.863336)
+mesh = SubResource("SphereMesh_5k86n")
+skeleton = NodePath("../..")
+
+[node name="rock_spawn_point34" type="MeshInstance3D" parent="RockSpawner" unique_id=295321280]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.7214425, 0.1942184, 3.3002408)
+mesh = SubResource("SphereMesh_5k86n")
+skeleton = NodePath("../..")
+
+[node name="rock_spawn_point35" type="MeshInstance3D" parent="RockSpawner" unique_id=2107595679]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.20073962, 0.1942184, -1.8717239)
+mesh = SubResource("SphereMesh_5k86n")
+skeleton = NodePath("../..")
+
+[node name="rock_spawn_point36" type="MeshInstance3D" parent="RockSpawner" unique_id=458240835]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5137537, 0.1942184, -3.1399083)
+mesh = SubResource("SphereMesh_5k86n")
+skeleton = NodePath("../..")
+
+[node name="rock_spawn_point37" type="MeshInstance3D" parent="RockSpawner" unique_id=1945281273]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.237035, 0.1942184, -2.620761)
+mesh = SubResource("SphereMesh_5k86n")
+skeleton = NodePath("../..")
+
+[node name="rock_spawn_point38" type="MeshInstance3D" parent="RockSpawner" unique_id=1813246263]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.3567142, 0.1942184, -3.8831398)
+mesh = SubResource("SphereMesh_5k86n")
+skeleton = NodePath("../..")
+
+[node name="rock_spawn_point39" type="MeshInstance3D" parent="RockSpawner" unique_id=1282848158]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.84383154, 0.1942184, -4.2021856)
+mesh = SubResource("SphereMesh_5k86n")
+skeleton = NodePath("../..")
+
+[node name="rock_spawn_point10" type="MeshInstance3D" parent="RockSpawner" unique_id=1602251410]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.9353395, -2.3841858e-07, 0.86744165)
+mesh = SubResource("SphereMesh_5k86n")
+skeleton = NodePath("../..")
+
+[node name="rock_spawn_point11" type="MeshInstance3D" parent="RockSpawner" unique_id=1639728859]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.2178597, -2.3841858e-07, 0.9322399)
+mesh = SubResource("SphereMesh_5k86n")
+skeleton = NodePath("../..")
+
+[node name="rock_spawn_point12" type="MeshInstance3D" parent="RockSpawner" unique_id=2066078867]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.031242, -2.3841858e-07, 1.0359172)
+mesh = SubResource("SphereMesh_5k86n")
+skeleton = NodePath("../..")
+
+[node name="rock_spawn_point13" type="MeshInstance3D" parent="RockSpawner" unique_id=1217207184]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.723287, -2.3841858e-07, 0.9140965)
+mesh = SubResource("SphereMesh_5k86n")
+skeleton = NodePath("../..")
+
+[node name="rock_spawn_point14" type="MeshInstance3D" parent="RockSpawner" unique_id=46295722]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.02395, -2.3841858e-07, 0.8648498)
+mesh = SubResource("SphereMesh_5k86n")
+skeleton = NodePath("../..")
+
+[node name="rock_spawn_point15" type="MeshInstance3D" parent="RockSpawner" unique_id=749996813]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.31943, -2.3841858e-07, 0.80264354)
+mesh = SubResource("SphereMesh_5k86n")
+skeleton = NodePath("../..")
+
+[node name="rock_spawn_point16" type="MeshInstance3D" parent="RockSpawner" unique_id=752659701]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.2277465, -2.3841858e-07, -0.865293)
+mesh = SubResource("SphereMesh_5k86n")
+skeleton = NodePath("../..")
+
+[node name="rock_spawn_point17" type="MeshInstance3D" parent="RockSpawner" unique_id=3055870]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.2277465, -2.3841858e-07, -0.865293)
+mesh = SubResource("SphereMesh_5k86n")
+skeleton = NodePath("../..")
+
+[node name="rock_spawn_point31" type="MeshInstance3D" parent="RockSpawner" unique_id=44054390]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.594481, -2.3841858e-07, -0.8758718)
+mesh = SubResource("SphereMesh_5k86n")
+skeleton = NodePath("../..")
+
+[node name="rock_spawn_point18" type="MeshInstance3D" parent="RockSpawner" unique_id=925905902]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.511909, -2.3841858e-07, -0.88645077)
+mesh = SubResource("SphereMesh_5k86n")
+skeleton = NodePath("../..")
+
+[node name="rock_spawn_point19" type="MeshInstance3D" parent="RockSpawner" unique_id=2087272347]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.2015953, -2.3841858e-07, -0.889977)
+mesh = SubResource("SphereMesh_5k86n")
+skeleton = NodePath("../..")
+
+[node name="rock_spawn_point20" type="MeshInstance3D" parent="RockSpawner" unique_id=1412249691]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.6867561, -2.3841858e-07, -0.89702934)
+mesh = SubResource("SphereMesh_5k86n")
+skeleton = NodePath("../..")
+
+[node name="rock_spawn_point21" type="MeshInstance3D" parent="RockSpawner" unique_id=1627797620]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.316496, -2.3841858e-07, -0.8935031)
+mesh = SubResource("SphereMesh_5k86n")
+skeleton = NodePath("../..")
+
+[node name="rock_spawn_point22" type="MeshInstance3D" parent="RockSpawner" unique_id=1367105388]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.080234, -2.3841858e-07, -0.999292)
+mesh = SubResource("SphereMesh_5k86n")
+skeleton = NodePath("../..")
+
+[node name="rock_spawn_point23" type="MeshInstance3D" parent="RockSpawner" unique_id=1754350048]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.115497, -2.3841858e-07, -0.9287661)
+mesh = SubResource("SphereMesh_5k86n")
+skeleton = NodePath("../..")
+
+[node name="rock_spawn_point24" type="MeshInstance3D" parent="RockSpawner" unique_id=74680961]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5936055, -2.3841858e-07, -0.82297736)
+mesh = SubResource("SphereMesh_5k86n")
+skeleton = NodePath("../..")
+
+[node name="rock_spawn_point25" type="MeshInstance3D" parent="RockSpawner" unique_id=702015324]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2938702, -2.3841858e-07, -0.81239843)
+mesh = SubResource("SphereMesh_5k86n")
+skeleton = NodePath("../..")
+
+[node name="rock_spawn_point26" type="MeshInstance3D" parent="RockSpawner" unique_id=270230217]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2938702, -2.3841858e-07, -0.81239843)
+mesh = SubResource("SphereMesh_5k86n")
+skeleton = NodePath("../..")
+
+[node name="rock_spawn_point27" type="MeshInstance3D" parent="RockSpawner" unique_id=1407454282]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7240782, -2.3841858e-07, -0.7912409)
+mesh = SubResource("SphereMesh_5k86n")
+skeleton = NodePath("../..")
+
+[node name="rock_spawn_point28" type="MeshInstance3D" parent="RockSpawner" unique_id=1568318909]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27592182, -2.3841858e-07, -0.8194511)
+mesh = SubResource("SphereMesh_5k86n")
+skeleton = NodePath("../..")
+
+[node name="rock_spawn_point29" type="MeshInstance3D" parent="RockSpawner" unique_id=1456744634]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.833076, -2.3841858e-07, -0.80534595)
+mesh = SubResource("SphereMesh_5k86n")
+skeleton = NodePath("../..")
+
+[node name="rock_spawn_point30" type="MeshInstance3D" parent="RockSpawner" unique_id=1274374208]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5509727, -2.3841858e-07, -0.80534595)
+mesh = SubResource("SphereMesh_5k86n")
+skeleton = NodePath("../..")
+
+[node name="rock_spawn_point2" type="MeshInstance3D" parent="RockSpawner" unique_id=1428667649]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.03573942, -3.5762787e-07, 0.99552083)
+mesh = SubResource("SphereMesh_5k86n")
+skeleton = NodePath("../..")
+
+[node name="rock_spawn_point3" type="MeshInstance3D" parent="RockSpawner" unique_id=894179912]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5521555, -3.5762787e-07, 0.93557096)
+mesh = SubResource("SphereMesh_5k86n")
+skeleton = NodePath("../..")
+
+[node name="Grass" type="StaticBody3D" parent="." unique_id=63057636]
+script = ExtResource("5_s364k")
